@@ -1,6 +1,7 @@
 Welcome to the syllables.pl wiki!
 
 struct:
+`
 ([wzWZ]\s+)*	<< w+domu / z+nosa (dołącza do sylaby)
 (
 	(		<< później
@@ -16,3 +17,4 @@ struct:
 	([bcćdfghjklłmńnpqrsśtvwzżźBCĆDFGHJKLŁMŃNPQRSŚTVWZŻŹ]{0,4})		<< spółgłoski
 	(?=([\s\.\-\?_,:;"!]+|$))	<< delimitery lub koniec ale bez nich
 )?
+`
